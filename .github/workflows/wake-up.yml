@@ -2,7 +2,7 @@ name: Wake Render Service (Wed & Fri - 6:15 PM IST)
 
 on:
   schedule:
-    - cron: "45 12 * * 3,5"  # Wed & Fri 6:15 PM IST
+    - cron: "*/2 * * * *"  # Wed & Fri 6:15 PM IST
   workflow_dispatch:
 
 jobs:
