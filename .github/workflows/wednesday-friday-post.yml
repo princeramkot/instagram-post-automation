@@ -2,7 +2,7 @@ name: Instagram Post Scheduler (Wed & Fri - 7:30 PM IST)
 
 on:
   schedule:
-    - cron: "*/3 * * * *"  # Wed & Fri 7:30 PM IST
+    - cron: "0 14 * * 3,5"  # Wed & Fri 7:30 PM IST
   workflow_dispatch:
 
 jobs:
@@ -12,7 +12,7 @@ jobs:
     steps:
       - name: Trigger Render Scheduler Endpoint (with retry)
         run: |
-          URL="https://instagram-poster-qfq2.onrender.com/scheduler/post"
+          URL="https://instagram-post-automation.onrender.com/scheduler/post"
 
           for i in 1 2 3; do
             echo "Attempt $i: Calling $URL"
